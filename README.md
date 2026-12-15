@@ -5,6 +5,10 @@ from photos of the real rooms, see `look/room_photos/`) in **Isaac Sim 6.2**, as
 3 h 21 min: it walks to each item, picks it up (floor, table, couch, mat), carries it and puts it where it belongs
 (laundry hamper, toy basket, rubbish bin, shoe mat, ...), and closes the dishwasher and a TV cabinet door.
 
+[![Watch the 56s Timelapse (1x for Cloth)](look/timelapse_thumb.png)](https://youtu.be/c3Y5NQ2mI9k)
+
+*Watch the full 3 h 21 min episode compressed into 56 seconds (slowed to 1x speed for deformable cloth handling).*
+
 The robot is operated by our own controller,
 [RareSense/universal-robot-control](https://github.com/RareSense/universal-robot-control) (branch `final-episode`):
 whole-body walking and balance, navigation, floor / table / couch picks, two-hand grasps, cloth handling, placing,
